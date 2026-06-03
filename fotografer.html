@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KALA.STUDIO | Premium Wedding Photography</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Swiper CSS CDN (Untuk Slider Testimonial) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- AOS (Animate On Scroll) CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+    
+    <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .font-serif-elegant {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        /* Custom warna dot pagination Swiper agar estetik gold */
+        .swiper-pagination-bullet-active {
+            background: #C5A880 !important;
+        }
+        /* Transisi halus untuk FAQ Accordion */
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 200px; /* Nilai aman untuk teks jawaban pendek */
+            padding-top: 1rem;
+        }
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkCharcoal: '#111827',
+                        elegantGold: '#C5A880',
+                        softGray: '#F9FAFB'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-darkCharcoal antialiased overflow-x-hidden">
+
+    <!-- 1. HEADER / NAVIGATION -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif-elegant text-2xl font-bold tracking-widest text-darkCharcoal hover:text-elegantGold transition-colors">
+                KALA.STUDIO
+            </a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium tracking-wider uppercase text-gray-600">
+                <a href="#home" class="hover:text-elegantGold transition-colors">Home</a>
+                <a href="#about" class="hover:text-elegantGold transition-colors">About</a>
+                <a href="#portfolio" class="hover:text-elegantGold transition-colors">Portfolio</a>
+                <a href="#testimonials" class="hover:text-elegantGold transition-colors">Kata Mereka</a>
+                <a href="#packages" class="hover:text-elegantGold transition-colors">Packages</a>
+                <a href="#faq" class="hover:text-elegantGold transition-colors">FAQ</a>
+                <a href="#contact" class="hover:text-elegantGold transition-colors">Contact</a>
+            </nav>
+            <div class="hidden md:block">
+                <a href="#contact" class="border border-darkCharcoal px-5 py-2 text-xs uppercase tracking-widest font-medium hover:bg-darkCharcoal hover:text-white transition-all duration-300">
+                    Book Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section id="home" class="relative h-screen flex items-center justify-center bg-gray-900 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070" alt="Hero Wedding" class="absolute inset-0 w-full h-full object-cover opacity-60">
+        <div class="absolute inset-0 bg-black/30"></div>
+        <div class="relative z-10 text-center text-white px-4 max-w-3xl" data-aos="fade-up" data-aos-duration="1000">
+            <span class="text-xs uppercase tracking-[0.3em] text-elegantGold font-semibold block mb-4">Wedding & Pre-Wedding Photographer</span>
+            <h1 class="font-serif-elegant text-5xl md:text-7xl font-light italic leading-tight mb-6">
+                Mengabadikan Cinta <br class="hidden md:block"> dalam Bentuk Cerita
+            </h1>
+            <p class="text-sm md:text-base font-light tracking-wide text-gray-200 max-w-xl mx-auto mb-8">
+                Pendekatan dokumenter dan sinematik yang jujur untuk menangkap setiap momen sakral sekali seumur hidup Anda.
+            </p>
+            <a href="#portfolio" class="inline-block bg-white text-darkCharcoal px-8 py-3.5 text-xs uppercase tracking-widest font-semibold hover:bg-elegantGold hover:text-white transition-all duration-300 shadow-sm">
+                Lihat Portofolio
+            </a>
+        </div>
+    </section>
+
+    <!-- 3. ABOUT SECTION -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="relative aspect-[3/4] bg-gray-100 overflow-hidden" data-aos="fade-right" data-aos-duration="800">
+                <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=2070" alt="Photographer" class="w-full h-full object-cover">
+            </div>
+            <div class="space-y-6" data-aos="fade-left" data-aos-duration="800">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-elegantGold font-semibold block mb-2">The Storyteller</span>
+                    <h2 class="font-serif-elegant text-4xl font-light text-darkCharcoal">Hi, Kami Kala Studio</h2>
+                </div>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Bagi kami, pernikahan bukan sekadar barisan acara formal. Pernikahan adalah kumpulan emosi mentah—tawa lepas bersama sahabat, tetesan air mata haru orang tua, dan tatapan penuh janji dari sepasang kekasih.
+                </p>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Berbasis di Serang, kami hadir dengan gaya visual yang <span class="italic">clean</span>, estetik, dan <span class="italic">timeless</span>. Kami tidak mendikte pose Anda, kami menangkap esensi asli dari hubungan Anda.
+                </p>
+                <div class="border-l-2 border-elegantGold pl-4 py-1 italic text-gray-500 text-sm">
+                    "Membuat momen sekilas menjadi warisan visual yang bisa Anda kenang selamanya."
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3.5 WHY CHOOSE US (CORE VALUES) SECTION -->
+    <section class="py-24 bg-softGray border-t border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-xs uppercase tracking-widest text-elegantGold font-semibold block mb-2">Our Pillars</span>
+                <h2 class="font-serif-elegant text-4xl font-light text-darkCharcoal">Mengapa Bersama Kala?</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                <!-- Pilar 1 -->
+                <div class="space-y-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 border border-elegantGold flex items-center justify-center mx-auto text-elegantGold">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3 class="font-serif-elegant text-xl font-medium text-darkCharcoal">Koneksi Tanpa Pose Kaku</h3>
+                    <p class="text-gray-500 text-xs leading-relaxed max-w-xs mx-auto">
+                        Kalian gak pinter bergaya depan kamera? Tenang, tim kami mengarahkan secara cair biar momen kalian terekam jujur, natural, dan apa adanya.
+                    </p>
+                </div>
+                <!-- Pilar 2 -->
+                <div class="space-y-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 border border-elegantGold flex items-center justify-center mx-auto text-elegantGold">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </div>
+                    <h3 class="font-serif-elegant text-xl font-medium text-darkCharcoal">Next-Day Teaser Guarantee</h3>
+                    <p class="text-gray-500 text-xs leading-relaxed max-w-xs mx-auto">
+                        Gak perlu nunggu berminggu-minggu buat pamer di medsos. Kami kirimkan 5 foto terbaik pilihan kurasi dalam 24 jam setelah acara beres.
+                    </p>
+                </div>
+                <!-- Pilar 3 -->
+                <div class="space-y-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 border border-elegantGold flex items-center justify-center mx-auto text-elegantGold">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <h3 class="font-serif-elegant text-xl font-medium text-darkCharcoal">Proteksi Berlapis (Backup)</h3>
+                    <p class="text-gray-500 text-xs leading-relaxed max-w-xs mx-auto">
+                        Keamanan momen sakral adalah segalanya. Kami selalu membawa kamera cadangan, lensa cadangan, dan langsung melakukan *double-backup* file di lokasi.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <!-- 5. PORTFOLIO SECTION -->
+    <section id="portfolio" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-xs uppercase tracking-widest text-elegantGold font-semibold block mb-2">Selected Works</span>
+                <h2 class="font-serif-elegant text-4xl font-light text-darkCharcoal">Galeri Cerita</h2>
+            </div>
+            
+            <!-- Grid 3 Kolom Sempurna untuk 9 Gambar (3x3) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Gambar 1 -->
+                <div class="group relative overflow-hidden bg-gray-200 aspect-[3/4]" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://i.pinimg.com/1200x/02/bd/34/02bd3408bfcef3a1211bace54a235767.jpg" alt="Portfolio 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs text-elegantGold uppercase tracking-wider mb-1">Holy Matrimony</span>
+                        <h4 class="font-serif-elegant text-xl text-white">Andra & Kiara</h4>
+                    </div>
+                </div>
+
+                <!-- Gambar 2 -->
+                <div class="group relative overflow-hidden bg-gray-200 aspect-[3/4]" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://i.pinimg.com/1200x/16/b8/5f/16b85f48edd5d7500b26310fbae5842b.jpg" alt="Portfolio 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs text-elegantGold uppercase tracking-wider mb-1">Wedding Day</span>
+                        <h4 class="font-serif-elegant text-xl text-white">Reza & Alyssa</h4>
+                    </div>
+                </div>
+
+                <!-- Gambar 3 -->
+                <div class="group relative overflow-hidden bg-gray-200 aspect-[3/4]" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://i.pinimg.com/736x/c2/da/70/c2da7009928033863f38d6085883d1d9.jpg" alt="Portfolio 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs text-elegantGold uppercase tracking-wider mb-1">Pre-Wedding</span>
+                        <h4 class="font-serif-elegant text-xl text-white">Dimas & Dinda</h4>
+                    </div>
+                </div>
+
+                <!-- Gambar 4 -->
+                <div class="group relative overflow-hidden bg-gray-200 aspect-[3/4]" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://i.pinimg.com/1200x/6e/fb/a4/6efba43eb757a65151fc8e6c90d44120.jpg" alt="Portfolio 4" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs text-elegantGold uppercase tracking-wider mb-1">Engagement</span>
+                        <h4 class="font-serif-elegant text-xl text-white">Fajar & Citra</h4>
+                    </div>
+                </div>
+
+                <!-- Gambar 5 (Baru) -->
+                <div class="group relative overflow-hidden bg-gray-200 aspect-[3/4]" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://i.pinimg.com/736x/09/a1/3d/09a13dc9952604b92ef24937eb91e4b4.jpg" alt="Portfolio 5" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs text-elegantGold uppercase tracking-wider mb-1">Wedding Moments</span>
+                        <h4 class="font-serif-elegant text-xl text-white">Gavin & Hesti</h4>
+                    </div>
+                </div>
+
+                <!-- Gambar 6 (Baru) -->
+                <div class="group relative overflow-hidden bg-gray-200 aspect-[3/4]" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://i.pinimg.com/1200x/2b/78/76/2b7876cdbfdb3b9a54d08b418b96cf74.jpg" alt="Portfolio 6" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs text-elegantGold uppercase tracking-wider mb-1">The Reception</span>
+                        <h4 class="font-serif-elegant text-xl text-white">Aditya & Vanya</h4>
+                    </div>
+                </div>
+
+                <!-- Gambar 7 (Baru) -->
+                <div class="group relative overflow-hidden bg-gray-200 aspect-[3/4]" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://i.pinimg.com/1200x/57/a9/ac/57a9ac2bb6ae6a5e43cbd7a042e874b6.jpg" alt="Portfolio 7" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs text-elegantGold uppercase tracking-wider mb-1">Intimate Session</span>
+                        <h4 class="font-serif-elegant text-xl text-white">Kevin & Nadya</h4>
+                    </div>
+                </div>
+
+                <!-- Gambar 8 (Baru) -->
+                <div class="group relative overflow-hidden bg-gray-200 aspect-[3/4]" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://i.pinimg.com/1200x/1e/af/c7/1eafc74648937a3721920f594efb8c2c.jpg" alt="Portfolio 8" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs text-elegantGold uppercase tracking-wider mb-1">Pre-Wedding Indoor</span>
+                        <h4 class="font-serif-elegant text-xl text-white">Rama & Shinta</h4>
+                    </div>
+                </div>
+
+                <!-- Gambar 9 (Baru) -->
+                <div class="group relative overflow-hidden bg-gray-200 aspect-[3/4]" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://i.pinimg.com/736x/51/e5/46/51e546ac1f1cdc2c5ecbfbabcc990a16.jpg" alt="Portfolio 9" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs text-elegantGold uppercase tracking-wider mb-1">The Promise</span>
+                        <h4 class="font-serif-elegant text-xl text-white">Bumi & Senja</h4>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+   <!-- 6. TESTIMONIALS SECTION (SWIPER SLIDER) -->
+    <section id="testimonials" class="py-24 bg-softGray border-t border-gray-100 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12" data-aos="fade-up">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-elegantGold font-semibold block mb-2">Love Letters</span>
+                    <h2 class="font-serif-elegant text-4xl font-light text-darkCharcoal">Kata Mereka</h2>
+                    <p class="text-gray-500 text-xs mt-2 font-light">Geser untuk melihat kisah nyata dari para pasangan kami.</p>
+                </div>
+                <div class="flex space-x-3 mt-6 md:mt-0">
+                    <button class="swiper-btn-prev border border-gray-300 hover:border-elegantGold text-gray-600 hover:text-elegantGold w-12 h-12 flex items-center justify-center transition-colors duration-300 focus:outline-none">
+                        <svg class="w-5 h-5 transform rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                    <button class="swiper-btn-next border border-gray-300 hover:border-elegantGold text-gray-600 hover:text-elegantGold w-12 h-12 flex items-center justify-center transition-colors duration-300 focus:outline-none">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="swiper testimonialSwiper !pb-14" data-aos="fade-up" data-aos-delay="100">
+                <div class="swiper-wrapper">
+                    
+                    <!-- Review 1 -->
+                    <div class="swiper-slide h-auto">
+                        <div class="bg-white p-8 border border-gray-100 flex flex-col justify-between h-full shadow-sm hover:border-elegantGold transition-all duration-300">
+                            <p class="text-gray-600 text-xs italic leading-relaxed mb-6">
+                                "Gak salah pilih pokoknya! Dari awal nyari vendor yang tone fotonya 'clean' dan gak lebay. Pas hari-H timnya seru parah, kita berdua yang aslinya kaku banget di depan kamera malah bisa ketawa lepas. Hasil fotonya bener-bener nangkep emosi jujur kita. Thank you Kala Studio!"
+                            </p>
+                            <div class="flex items-center space-x-3 pt-4 border-t border-gray-100">
+                                <div class="w-10 h-10 rounded-full bg-gray-200 overflow-hidden">
+                                    <img src="https://i.pinimg.com/1200x/c6/5c/dd/c65cdd8857b8e30b0a4a22d6b2b8156b.jpg" alt="Andra & Kiara" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <h4 class="font-serif-elegant text-sm font-semibold text-darkCharcoal">Andra & Kiara</h4>
+                                    <span class="text-[10px] text-gray-400 uppercase tracking-wider">Jakarta — Holy Matrimony</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="swiper-slide h-auto">
+                        <div class="bg-white p-8 border border-gray-100 flex flex-col justify-between h-full shadow-sm hover:border-elegantGold transition-all duration-300">
+                            <p class="text-gray-600 text-xs italic leading-relaxed mb-6">
+                                "Jujur aku nangis pas pertama kali dapet link foto-fotonya. Proses editingnya rapi banget dan sinematik. Semua momen penting—bahkan pas papah lagi terharu nahan nangis—bisa ketangkap se-perfect itu. Buat pasangan yang mau vibe minimalist modern, wajib booking mereka!"
+                            </p>
+                            <div class="flex items-center space-x-3 pt-4 border-t border-gray-100">
+                                <div class="w-10 h-10 rounded-full bg-gray-200 overflow-hidden">
+                                    <img src="https://i.pinimg.com/736x/2a/58/fc/2a58fc7cf408e2c29097b398c9997296.jpg" alt="Reza & Alyssa" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <h4 class="font-serif-elegant text-sm font-semibold text-darkCharcoal">Reza & Alyssa</h4>
+                                    <span class="text-[10px] text-gray-400 uppercase tracking-wider">Tasik — Wedding Day</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="swiper-slide h-auto">
+                        <div class="bg-white p-8 border border-gray-100 flex flex-col justify-between h-full shadow-sm hover:border-elegantGold transition-all duration-300">
+                            <p class="text-gray-600 text-xs italic leading-relaxed mb-6">
+                                "Prewedding session tergokil sih. Kita konsepnya street photography dan mereka bisa nge-direct gayanya santai banget, gak kaku sama sekali. Komunikasi dari pas awal nyusun moodboard sampai delivery bener-bener cepet. Teaser videonya dapet pujian dari semua temen pas di-share!"
+                            </p>
+                            <div class="flex items-center space-x-3 pt-4 border-t border-gray-100">
+                                <div class="w-10 h-10 rounded-full bg-gray-200 overflow-hidden">
+                                    <img src="https://i.pinimg.com/736x/d7/70/04/d7700402835de5997ccf07039baa6823.jpg" alt="Dimas & Dinda" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <h4 class="font-serif-elegant text-sm font-semibold text-darkCharcoal">Dimas & Dinda</h4>
+                                    <span class="text-[10px] text-gray-400 uppercase tracking-wider">Bandung — Pre-Wedding</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 4 -->
+                    <div class="swiper-slide h-auto">
+                        <div class="bg-white p-8 border border-gray-100 flex flex-col justify-between h-full shadow-sm hover:border-elegantGold transition-all duration-300">
+                            <p class="text-gray-600 text-xs italic leading-relaxed mb-6">
+                                "Komunikasi dari awal order sampai hari eksekusi bener-bener gampang. Tim fotografernya sangat mengerti celah sudut pengambilan gambar yang pas dan kelihatan anggun. Hasil cetakan album fisiknya juga tebal dan mewah beneran premium."
+                            </p>
+                            <div class="flex items-center space-x-3 pt-4 border-t border-gray-100">
+                                <div class="w-10 h-10 rounded-full bg-gray-200 overflow-hidden">
+                                    <img src="https://i.pinimg.com/736x/fb/b0/e4/fbb0e4d57421d03576432fe307e5ba16.jpg" alt="Fajar & Citra" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <h4 class="font-serif-elegant text-sm font-semibold text-darkCharcoal">Fajar & Citra</h4>
+                                    <span class="text-[10px] text-gray-400 uppercase tracking-wider">Yogyakarta — Engagement</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 5 -->
+                    <div class="swiper-slide h-auto">
+                        <div class="bg-white p-8 border border-gray-100 flex flex-col justify-between h-full shadow-sm hover:border-elegantGold transition-all duration-300">
+                            <p class="text-gray-600 text-xs italic leading-relaxed mb-6">
+                                "Suka banget sama pengerjaan color grading-nya. Gak berlebihan tapi dapet banget nuansa romantis dan hangatnya. Pas dipajang di area dekorasi resepsi, banyak tamu undangan yang nanyain vendor fotonya pakai siapa. Recommended banget pokoknya!"
+                            </p>
+                            <div class="flex items-center space-x-3 pt-4 border-t border-gray-100">
+                                <div class="w-10 h-10 rounded-full bg-gray-200 overflow-hidden">
+                                    <img src="https://i.pinimg.com/736x/f5/21/eb/f521eb14823b1b779873b35a19dcdda1.jpg" alt="Gavin & Hesti" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <h4 class="font-serif-elegant text-sm font-semibold text-darkCharcoal">Gavin & Hesti</h4>
+                                    <span class="text-[10px] text-gray-400 uppercase tracking-wider">Jakarta — Wedding Moments</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PRICING & PACKAGES SECTION -->
+    <section id="packages" class="py-24 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-xs uppercase tracking-widest text-elegantGold font-semibold block mb-2">Our Investment</span>
+                <h2 class="font-serif-elegant text-4xl font-light text-darkCharcoal">Paket & Investasi</h2>
+                <p class="text-gray-500 text-xs mt-2 font-light">Pilih paket yang paling pas untuk mengabadikan momen magis Anda.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                <!-- Paket 1 -->
+                <div class="bg-softGray border border-gray-200 p-8 flex flex-col justify-between hover:border-elegantGold transition-all duration-300 relative group" data-aos="fade-up" data-aos-delay="100">
+                    <div>
+                        <span class="text-xs uppercase tracking-widest text-gray-400 font-semibold block mb-1">Essential Memory</span>
+                        <h3 class="font-serif-elegant text-2xl font-medium text-darkCharcoal mb-4">Bronze Package</h3>
+                        <div class="mb-6"><span class="font-serif-elegant text-3xl font-semibold text-darkCharcoal">Rp 1.500.000</span></div>
+                        <p class="text-gray-500 text-xs leading-relaxed mb-6 pb-6 border-b border-gray-200/60">Cocok untuk acara intim seperti Lamaran, Akad Nikah simpel, atau Intimate Pre-Wedding.</p>
+                        <ul class="space-y-3 text-xs text-gray-600 mb-8">
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>1 Fotografer Profesional</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>3 Hours Session</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>30 Photos Edited (Color Graded)</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>All Raw Files via Google Drive Link</span></li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6281234567890?text=Halo%20Kala%20Studio" target="_blank" class="w-full text-center border border-darkCharcoal py-3 text-xs uppercase tracking-widest font-medium hover:bg-darkCharcoal hover:text-white transition-all duration-300">Pilih Paket</a>
+                </div>
+                <!-- Paket 2 -->
+                <div class="bg-softGray border-2 border-elegantGold p-8 flex flex-col justify-between relative group shadow-xl transform md:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
+                    <span class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-elegantGold text-white text-[10px] uppercase tracking-widest px-3 py-1 font-semibold">Most Popular</span>
+                    <div>
+                        <span class="text-xs uppercase tracking-widest text-elegantGold font-semibold block mb-1">Complete Story</span>
+                        <h3 class="font-serif-elegant text-2xl font-medium text-darkCharcoal mb-4">Silver Package</h3>
+                        <div class="mb-6"><span class="font-serif-elegant text-3xl font-semibold text-darkCharcoal">Rp 3.000.000</span></div>
+                        <p class="text-gray-500 text-xs leading-relaxed mb-6 pb-6 border-b border-gray-200/60">Paket paling ideal untuk liputan penuh Hari Pernikahan dari persiapan hingga resepsi selesai.</p>
+                        <ul class="space-y-3 text-xs text-gray-600 mb-8">
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>2 Fotografer (Main & Candid)</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>Up to 6 Hours Session</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>70 Photos Premium Edited</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>1 Exclusive Flashdisk (All Files)</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>1 Cetak Foto 16R + Bingkai Minimalis</span></li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6281234567890?text=Halo%20Kala%20Studio" target="_blank" class="w-full text-center bg-darkCharcoal text-white py-3 text-xs uppercase tracking-widest font-medium hover:bg-elegantGold transition-all duration-300">Pilih Paket</a>
+                </div>
+                <!-- Paket 3 -->
+                <div class="bg-softGray border border-gray-200 p-8 flex flex-col justify-between hover:border-elegantGold transition-all duration-300 relative group" data-aos="fade-up" data-aos-delay="300">
+                    <div>
+                        <span class="text-xs uppercase tracking-widest text-gray-400 font-semibold block mb-1">Cinematic & Luxury</span>
+                        <h3 class="font-serif-elegant text-2xl font-medium text-darkCharcoal mb-4">Gold Cinematic</h3>
+                        <div class="mb-6"><span class="font-serif-elegant text-3xl font-semibold text-darkCharcoal">Rp 5.000.000</span></div>
+                        <p class="text-gray-500 text-xs leading-relaxed mb-6 pb-6 border-b border-gray-200/60">Paket super lengkap gabungan Foto & Video untuk dokumentasi termewah dan paling megah.</p>
+                        <ul class="space-y-3 text-xs text-gray-600 mb-8">
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>2 Fotografer + 1 Videografer</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>Full Day Coverage (Max 10 Jam)</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>100 Photos Premium Edited</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>1 Cinematic Teaser (1 Menit)</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-elegantGold">✓</span> <span>Premium Photobook + Exclusive Box</span></li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6281234567890?text=Halo%20Kala%20Studio" target="_blank" class="w-full text-center border border-darkCharcoal py-3 text-xs uppercase tracking-widest font-medium hover:bg-darkCharcoal hover:text-white transition-all duration-300">Pilih Paket</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6.5 FAQ SECTION (INTERACTIVE ACCORDION) -->
+    <section id="faq" class="py-24 bg-softGray">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-xs uppercase tracking-widest text-elegantGold font-semibold block mb-2">Common Inquiries</span>
+                <h2 class="font-serif-elegant text-4xl font-light text-darkCharcoal">Pertanyaan Populer</h2>
+                <p class="text-gray-500 text-xs mt-2 font-light">Segala detail mendasar yang wajib kalian ketahui sebelumnya.</p>
+            </div>
+
+            <!-- Accordion Wrapper -->
+            <div class="space-y-4">
+                
+                <!-- FAQ Item 1 -->
+                <div class="faq-item bg-white border border-gray-100 p-6 shadow-sm cursor-pointer hover:border-elegantGold/50 transition-colors duration-300" data-aos="fade-up">
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-sm font-medium text-darkCharcoal">Berapa lama proses pengerjaan hasil akhir editing?</h4>
+                        <span class="faq-icon text-gray-400 transition-transform duration-300">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer text-xs text-gray-500 leading-relaxed">
+                        Untuk jaminan *Next-Day Teaser* (5 foto terbaik) akan dikirim dalam 24 jam. Sedangkan untuk pengerjaan penuh seluruh berkas kurasi editan memerlukan waktu maksimal 14–21 hari kerja setelah acara selesai.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item bg-white border border-gray-100 p-6 shadow-sm cursor-pointer hover:border-elegantGold/50 transition-colors duration-300" data-aos="fade-up">
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-sm font-medium text-darkCharcoal">Apakah Kala Studio melayani dokumentasi di luar kota Serang?</h4>
+                        <span class="faq-icon text-gray-400 transition-transform duration-300">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer text-xs text-gray-500 leading-relaxed">
+                        Tentu saja bisa! Kami siap terbang dan berjalan ke manapun cerita cinta kalian bersemi. Untuk luar kota Serang, akan ada biaya tambahan akomodasi dan transportasi sesuai lokasi tujuan.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item bg-white border border-gray-100 p-6 shadow-sm cursor-pointer hover:border-elegantGold/50 transition-colors duration-300" data-aos="fade-up">
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-sm font-medium text-darkCharcoal">Bagaimana sistem pembayaran dan penguncian tanggal?</h4>
+                        <span class="faq-icon text-gray-400 transition-transform duration-300">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer text-xs text-gray-500 leading-relaxed">
+                        Untuk mengamankan slot tanggal acara, diperlukan *Down Payment* (DP) sebesar 30%. Pelunasan biaya sisa paket dilakukan selambat-lambatnya H-7 sebelum hari pelaksanaan eksekusi dimulai.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item bg-white border border-gray-100 p-6 shadow-sm cursor-pointer hover:border-elegantGold/50 transition-colors duration-300" data-aos="fade-up">
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-sm font-medium text-darkCharcoal">Bagaimana jika terjadi perubahan tanggal acara (Reschedule)?</h4>
+                        <span class="faq-icon text-gray-400 transition-transform duration-300">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer text-xs text-gray-500 leading-relaxed">
+                        Kami sangat fleksibel. Konfirmasi penundaan atau jadwal ulang dapat dilakukan maksimal H-30 sebelum tanggal utama, dengan catatan slot tanggal baru pilihan kalian masih kosong di jadwal internal kami.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. SERVICES / PROCESS SECTION -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-xs uppercase tracking-widest text-elegantGold font-semibold block mb-2">How We Work</span>
+                <h2 class="font-serif-elegant text-4xl font-light text-darkCharcoal">Layanan & Proses</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="text-center p-6 border border-gray-100 bg-softGray hover:border-elegantGold/50 transition-colors duration-300 shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-darkCharcoal text-elegantGold font-serif-elegant text-xl flex items-center justify-center mx-auto mb-6 rounded-full">01</div>
+                    <h3 class="font-serif-elegant text-2xl font-medium mb-3">Koneksi & Konsep</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Kita ngobrol santai via kopi atau Zoom untuk bedah moodboard, menentukan konsep baju, lokasi, hingga vibe yang kalian mau.</p>
+                </div>
+                <div class="text-center p-6 border border-gray-100 bg-softGray hover:border-elegantGold/50 transition-colors duration-300 shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-darkCharcoal text-elegantGold font-serif-elegant text-xl flex items-center justify-center mx-auto mb-6 rounded-full">02</div>
+                    <h3 class="font-serif-elegant text-2xl font-medium mb-3">Hari Eksekusi</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Tim kami bergerak secara cair dan profesional di lapangan. Kami pastikan kalian menikmati hari bahagia tanpa rasa kaku.</p>
+                </div>
+                <div class="text-center p-6 border border-gray-100 bg-softGray hover:border-elegantGold/50 transition-colors duration-300 shadow-sm" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 bg-darkCharcoal text-elegantGold font-serif-elegant text-xl flex items-center justify-center mx-auto mb-6 rounded-full">03</div>
+                    <h3 class="font-serif-elegant text-2xl font-medium mb-3">Hasil Akhir Premium</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Proses color grading yang teliti untuk menghasilkan foto yang bercerita, dikemas eksklusif dalam bentuk digital link.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- 8. CONTACT SECTION -->
+    <section id="contact" class="bg-darkCharcoal text-white py-24 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070" alt="Footer Bg" class="w-full h-full object-cover">
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto px-6 text-center" data-aos="fade-up">
+            <span class="text-xs uppercase tracking-[0.2em] text-elegantGold font-semibold block mb-4">Let's Create Something Timeless</span>
+            <h2 class="font-serif-elegant text-4xl md:text-6xl font-light italic mb-8 leading-tight">Mari Rencanakan Hari <br> Bahagiamu Bersama Kami</h2>
+            <p class="text-gray-400 text-sm max-w-lg mx-auto mb-10 font-light">Tanggal pernikahan favorit biasanya terisi dengan cepat. Hubungi kami sekarang untuk konsultasi gratis mengenai ketersediaan jadwal.</p>
+            <a href="https://wa.me/6281234567890?text=Halo%20Kala%20Studio" target="_blank" class="inline-flex items-center space-x-3 bg-elegantGold text-darkCharcoal px-8 py-4 text-xs uppercase tracking-widest font-bold hover:bg-white hover:text-darkCharcoal transition-all duration-300 shadow-lg">
+                <span>Hubungi via WhatsApp</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- 9. FOOTER BAR -->
+    <footer class="bg-darkCharcoal text-gray-500 text-xs py-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <p>&copy; 2026 KALA.STUDIO. All Rights Reserved.</p>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-elegantGold">Instagram</a>
+                <a href="#" class="hover:text-elegantGold">TikTok</a>
+                <a href="#" class="hover:text-elegantGold">Pinterest</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Swiper JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- AOS (Animate On Scroll) JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+    <!-- Logic Script Gabungan -->
+    <script>
+        // 1. Inisialisasi Efek Animasi AOS (Fade-in saat di-scroll)
+        AOS.init({
+            once: true, // Animasi cuma jalan sekali pas di-scroll ke bawah
+            duration: 800,
+            easing: 'ease-out'
+        });
+
+        // 2. Inisialisasi Slider Testimonial Swiper.js
+        var swiper = new Swiper(".testimonialSwiper", {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            grabCursor: true,
+            loop: true,
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-btn-next",
+                prevEl: ".swiper-btn-prev",
+            },
+            breakpoints: {
+                768: {
+                    slidesPerView: 3,
+                }
+            }
+        });
+
+        // 3. Logic Interaktif FAQ Accordion (Klik buka-tutup)
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            item.addEventListener('click', () => {
+                // Tutup item FAQ lain yang mungkin lagi kebuka (efek tunggal)
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+                // Toggle item yang diklik
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
